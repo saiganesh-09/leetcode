@@ -6,7 +6,7 @@ class Solution:
         for num in nums:
             if freq[num]==1:
                 return num
-        return -1 
+        return -1
         # result=0
         # for i in nums:
         #     result^=i
