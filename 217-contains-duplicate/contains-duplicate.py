@@ -1,8 +1,13 @@
 class Solution:
     def containsDuplicate(self, nums: list[int]) -> bool:
-        checking=set()
-        for num in nums:
-            if num in checking:
+        nums.sort()
+        for i in range(1,len(nums)):
+            if nums[i]==nums[i-1]:
                 return True
-            checking.add(num)
         return False
+        # checking=set()
+        # for num in nums:
+        #     if num in checking:
+        #         return True
+        #     checking.add(num)
+        # return False
